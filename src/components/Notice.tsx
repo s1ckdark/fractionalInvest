@@ -5,15 +5,15 @@ type Props = {
 
 export default function Notice({ primary, secondary }: Props) {
   return (
-    <div className="space-y-4">
-      <div className="space-y-1 text-gray-800">
+    <div className="flex flex-col items-center gap-8">
+      <div>
         {primary.map((line, i) => (
-          <p key={i} className="text-base sm:text-lg leading-relaxed">
+          <p key={i} className="text-[22px] leading-[40px] font-normal text-black">
             {line}
           </p>
         ))}
       </div>
-      <p className="text-sm text-gray-600">{secondary}</p>
+      <p className="text-[22px] leading-[40px] font-normal text-black">{secondary}</p>
     </div>
   )
 }

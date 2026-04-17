@@ -2,12 +2,9 @@ type Props = { email: string }
 
 export default function ContactInfo({ email }: Props) {
   return (
-    <p className="text-sm text-gray-600">
+    <p className="text-[20px] leading-[30px] font-medium text-black">
       문의:{' '}
-      <a
-        href={`mailto:${email}`}
-        className="underline hover:text-gray-900"
-      >
+      <a href={`mailto:${email}`} className="hover:underline">
         {email}
       </a>
     </p>
